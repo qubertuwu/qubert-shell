@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors / OS
+.DS_Store
+*.bak
+*.swp
+*~
+
+# Local caches
+config/hypr/custom/scripts/mpvpaper_thumbnails/

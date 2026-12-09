@@ -1,14 +1,18 @@
 <div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Qubert Shell">
+</div>
 
-# 🖥️ Qubert Shell
+<div align="center">
 
 **Полностью кастомная оболочка для Hyprland: Quickshell-шелл на Material 3 Expressive + Hyprland-конфиг на Lua + куча личных фишек.**
 
-[![CachyOS](https://img.shields.io/badge/CachyOS-08A283?style=for-the-badge&logo=cachyos&logoColor=white)](#)
-[![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)](#)
-[![Hyprland](https://img.shields.io/badge/Hyprland_0.57%2B-58E1FF?style=for-the-badge&logo=hyprland&logoColor=11111b)](#)
-[![Quickshell](https://img.shields.io/badge/Quickshell-QML-8B7BFF?style=for-the-badge&logo=qt&logoColor=white)](#)
-[![License](https://img.shields.io/badge/License-GPL--3.0-2ea043?style=for-the-badge)](LICENSE)
+[![CachyOS](https://img.shields.io/badge/CachyOS-08A283?style=for-the-badge&logo=cachyos&logoColor=white&labelColor=0d0b1a)](https://cachyos.org)
+[![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white&labelColor=0d0b1a)](https://archlinux.org)
+[![Hyprland](https://img.shields.io/badge/Hyprland_0.57%2B-58E1FF?style=for-the-badge&logo=hyprland&logoColor=11111b&labelColor=0d0b1a)](https://hypr.land)
+[![Quickshell](https://img.shields.io/badge/Quickshell-QML-8B7BFF?style=for-the-badge&logo=qt&logoColor=white&labelColor=0d0b1a)](https://quickshell.org)
+[![License](https://img.shields.io/badge/License-GPL--3.0-2ea043?style=for-the-badge&labelColor=0d0b1a)](#-лицензия)
+
+[Скриншоты](#-скриншоты) · [Фишки](#-фишки) · [Горячие клавиши](#%EF%B8%8F-горячие-клавиши) · [Структура](#-структура-репозитория) · [Установка](#-установка)
 
 </div>
 
@@ -123,6 +127,7 @@ qubert-shell/
 │   ├── caelestia/                # hypr-user.lua (NVIDIA, мониторы, автозапуск)
 │   ├── quickshell/end4-pC/       # сам шелл (QML)
 │   └── illogical-impulse/        # настройки шелла (раскладка панели, виджеты, тема)
+├── assets/banner.svg            # баннер для README
 ├── screenshots/                  # скриншоты для README
 ├── docs/
 │   ├── HOTKEYS.md                # полный список горячих клавиш
@@ -215,6 +220,10 @@ qs -c end4-pC -d     # если шелл не поднялся сам
 
 <div align="center">
 
+**[GitHub](https://github.com/qubertuwu/qubert-shell)** · **[Issues](https://github.com/qubertuwu/qubert-shell/issues)** · **[Лицензия](LICENSE)**
+
 Сделано с ❤️ на CachyOS · Hyprland · Quickshell
+
+<sub>GPL-3.0 · qubertuwu</sub>
 
 </div>
